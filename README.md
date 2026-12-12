@@ -4,13 +4,27 @@
 
 Anti-slop skill system for AI coding agents.
 
-## Overview
+## Tech Stack
 
-| Property | Value |
+| Component | Details |
 | :--- | :--- |
-| **Stack** | `Python` |
-| **Owner** | [candraprasetya](https://github.com/candraprasetya) |
-| **Repository** | [candraprasetya/fluxterprise-skills](https://github.com/candraprasetya/fluxterprise-skills) |
+| **Branch** | `main` |
+| **Primary Language** | `Python` |
+
+## Project Structure
+
+- `assets/`
+- `docs/`
+- `images/`
+- `scripts/`
+- `skills/`
+- `.gitignore`
+- `.markdownlint.json`
+- `CHANGELOG.md`
+- `CODE_OF_CONDUCT.md`
+- `CONTRIBUTING.md`
+- `LICENSE`
+- `SECURITY.md`
 
 ## Getting Started
 
