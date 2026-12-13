@@ -15,6 +15,35 @@ allowed-tools: Read Write Edit Glob Grep
 
 ---
 
+## Skill Routing (Flutter & Cross-Platform)
+
+Route to the matching skill automatically based on the user's intent:
+
+| Intent | Skill |
+| :--- | :--- |
+| Build new Flutter app / screen / BLoC / Firebase | `fluxterprise-flutter-scalable-app` |
+| Enforce Flutter code & architecture gate | `fluxterprise-flutter` |
+| Flutter animations & frame-budget motion | `fluxterprise-flutter-motion` |
+| Audit overall Flutter architecture & boundaries | `fluxterprise-architecture-auditor` |
+| Audit Atomic Design & token compliance | `fluxterprise-atomic-design-system-auditor` |
+| Audit CI/CD pipelines & release readiness | `fluxterprise-cicd-architecture-auditor` |
+| Audit Dart isolates, async, & event loop | `fluxterprise-runtime-performance-auditor` |
+| Audit BLoC/Cubit/Riverpod state scoping | `fluxterprise-state-management-auditor` |
+| Audit testability & DI seams | `fluxterprise-testability-architecture-auditor` |
+| Audit widget rebuilds, `saveLayer`, & slivers | `fluxterprise-widget-performance-analyzer` |
+| Mobile security, SSL pinning, & Anti-REA | `fluxterprise-flutter-anti-rea` |
+| Senior Flutter production & memory-leak lessons | `fluxterprise-flutter-senior-lessons` |
+
+## Unified Verification Gate (Definition of Done)
+
+Before claiming any Flutter or web task is complete, run and report actual output from:
+- `flutter analyze` (or `dart analyze`) — zero errors/warnings
+- `flutter test` — all relevant tests passing
+- `dart format --output=none --set-exit-if-changed .` — formatting clean
+- **Multilingual & No-Hardcode Check**: All user-facing strings must be externalized into structured localization files (e.g. `.arb` / `AppLocalizations` or i18n JSON), and all colors, spacing, and typography must reference design tokens—never raw hardcoded values.
+
+---
+
 ## First-Run Install Wizard
 
 fluxterprise is a system: this core file plus optional **skills**, one per concern (`fluxterprise-ui`, `fluxterprise-copywriting`, and so on, each a folder with a `SKILL.md`). This section installs them once. It is an **offer, not a requirement**: if the user prefers, this file alone remains a complete gate.

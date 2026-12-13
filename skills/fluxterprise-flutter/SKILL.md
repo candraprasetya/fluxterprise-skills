@@ -19,6 +19,34 @@ allowed-tools: Read Write Edit Glob Grep
 - Every entry has the same shape: **Tell** (the pattern), **Why** (why it falls below the gate), **Fix** (what to do instead), with the governing core rule cited as FG-XX or FR-XX.
 - This skill assumes the enterprise starter kit architecture: feature-first clean architecture, Cubit-only state management, GetIt DI, GoRouter navigation, freezed sealed states, fpdart Either for error handling.
 - The Quality Gate in the core remains the gate. The "Flutter Skill Checklist" at the end of this file is the Flutter-specific supplement to run alongside it.
+- **Discovery, Ponytail & Karpathy Gate**: Before scaffolding a new app or major feature, ask clarifying questions and recommend the right state management (Cubit vs BLoC vs Riverpod vs ValueNotifier), surface assumptions explicitly, apply YAGNI (no empty boilerplate), make surgical edits, and verify with `flutter analyze` and `flutter test` before claiming done.
+- **Multilingual & Structured Tokens Gate**: Never hardcode user-facing strings in widgets—use structured localization (`flutter_localizations` + `.arb` / `AppLocalizations` or `easy_localization`). Never hardcode raw `Color(0x...)`, magic spacing numbers, or inline `TextStyle`s—always use `Theme.of(context)` and design tokens.
+
+### Platform-Specific Optimization Matrix
+
+| Platform | Key Optimization Focus |
+| :--- | :--- |
+| **Android** | Impeller rendering, AGP 9.1.1+ / Gradle 9.3.1+, R8/ProGuard shrinking, `--split-per-abi`, `RepaintBoundary`, `FLAG_SECURE` |
+| **iOS** | Impeller/Metal, Cupertino scroll physics & SafeArea, Keychain (`flutter_secure_storage`), FFIgen Obj-C interop |
+| **Web** | `--wasm` (SkWasm) + `--web-content-hash`, `deferred as` code splitting, avoid heavy `BackdropFilter`/`saveLayer`, semantic HTML/ARIA tree |
+| **macOS** | `PlatformMenuBar`, keyboard `Shortcuts`/`Actions`, responsive window resizing, trackpad scroll physics |
+| **Windows** | High-DPI scaling, keyboard focus/hover states, MSIX/Win32 packaging, avoid mobile-only plugins |
+| **Linux** | Wayland/X11 compatibility, system font fallback, desktop keyboard navigation, GTK window sizing |
+
+### Flutter 3.50.0 & Dart 3.14 Standardization
+
+- **Standalone UI Packages**: Default to `material_ui` and `cupertino_ui` standalone packages for new projects (SDK-bundled Material/Cupertino are deprecated in 3.50).
+- **Direct Native Interop**: Prefer FFIgen (C / Objective-C) and JNIgen (Java / Kotlin), or Pigeon native interop mode, over legacy `MethodChannel` for synchronous or high-frequency native calls.
+- **Web Wasm**: Build production web with `--wasm --web-content-hash` for cache-busted assets.
+- **Android Build**: Require AGP 9.1.1+, Gradle 9.3.1+, and Kotlin Gradle Plugin 2.4.10+.
+- **Accessibility**: Use `SemanticsRole.slider` for custom sliders and verify keyboard/screen-reader navigation.
+
+### Code Hygiene, Entity & Widget Discipline
+
+- **Reusable Widgets**: Extract repeated UI patterns into small, parameterized reusable widgets—never copy-paste widget trees across screens.
+- **Minimal & Clean Imports**: Avoid unused imports or heavy barrel-file imports that pull in unneeded symbols; keep imports surgical (`flutter analyze` must pass with zero unused-import warnings).
+- **Business-Driven Entities (Not 1 Response = 1 Entity)**: Design domain entities around actual business concepts, not 1:1 mirrors of every API response. Map multiple DTOs into cohesive domain entities.
+- **Lean Screen Models**: Each screen/state should only carry the model and fields it actually renders—no redundant, unused, or speculative fields.
 
 ---
 
