@@ -25,3 +25,8 @@ pubspec.lock
 # Temporary
 tmp/
 temp/
+
+# Next.js web
+web/node_modules/
+web/.next/
+web/out/
