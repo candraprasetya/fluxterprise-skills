@@ -1,19 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="100%" height="200" fill="none">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="200" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0EA5E9"/>
-      <stop offset="55%" stop-color="#0969DA"/>
-      <stop offset="100%" stop-color="#1D4ED8"/>
-    </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
-    </pattern>
-  </defs>
-  <rect width="1200" height="200" rx="12" fill="url(#bg)"/>
-  <rect width="1200" height="200" rx="12" fill="url(#grid)"/>
-  <circle cx="1100" cy="30" r="140" fill="#FFFFFF" fill-opacity="0.06"/>
-  <circle cx="1140" cy="180" r="90" fill="#BAE6FD" fill-opacity="0.12"/>
-  <text x="56" y="88" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#FFFFFF" letter-spacing="-0.8">fluxterprise-skills</text>
-  <text x="56" y="124" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#E0F2FE">Anti-slop skill system for AI coding agents.</text>
-  <text x="56" y="166" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600" fill="#BFDBFE">Python</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="100%" height="150" fill="none">
+  <rect x="1" y="1" width="1198" height="148" rx="20" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Clean two-tone blue F mark (no card background) -->
+  <path d="M40 76V64C40 52 48 44 60 44H86C88.2 44 90 45.8 90 48V56C90 58.2 88.2 60 86 60H62C58 60 56 62 56 66V68L40 76Z" fill="#00529C"/>
+  <path d="M40 81L56 73C56 73 60 71 65 71H80C82.2 71 84 72.8 84 75V83C84 85.2 82.2 87 80 87H62C58 87 56 89 56 93V102C56 104.2 54.2 106 52 106H44C41.8 106 40 104.2 40 102V81Z" fill="#0284C7"/>
+
+  <text x="112" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="30" font-weight="700" fill="#0F172A" letter-spacing="-0.6">fluxterprise-skills</text>
+  <text x="112" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="14.5" fill="#475569">35 engineering, workflow, and design skills for AI coding agents.</text>
+
+  <!-- Compact rounded pills -->
+  <rect x="820" y="59" width="96" height="32" rx="16" fill="#F1F5F9"/>
+  <text x="868" y="79" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">35 Skills</text>
+
+  <rect x="926" y="59" width="114" height="32" rx="16" fill="#F1F5F9"/>
+  <text x="983" y="79" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12.5" font-weight="500" fill="#334155">Flutter &amp; Web</text>
+
+  <rect x="1050" y="59" width="118" height="32" rx="16" fill="#EBF4FF"/>
+  <text x="1109" y="79" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12.5" font-weight="600" fill="#00529C">DESIGN.md</text>
 </svg>
