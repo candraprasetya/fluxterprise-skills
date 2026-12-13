@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "src/app/globals.css"
+        ],
+        "createdAt": "2026-12-13T20:25:05.346Z",
+        "reason": "user confirmed: user explicitly requested .hero-heading gradient text in their editorial portfolio specification"
+      }
+    ]
+  }
+}
