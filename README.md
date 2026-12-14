@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/owner-candraprasetya-0EA5E9?style=flat-square" alt="Owner" />
 </p>
 
-A set of **31 engineering, workflow, and design skills** for AI coding agents, built for production **Flutter** and **web** development.
+A set of **35 engineering, workflow, and design skills** for AI coding agents, built for production **Flutter** and **web** development.
 
 ---
 
@@ -107,7 +107,7 @@ python3 fluxterprise-skills/scripts/validate_skills.py
 
 ---
 
-## Skill Catalog (31 Skills)
+## Skill Catalog (35 Skills)
 
 <p align="center">
   <img src="images/skill-map.svg" alt="Skill Map" width="100%" />
@@ -557,7 +557,7 @@ Hard-earned production lessons from senior Flutter engineers: avoiding fear-driv
 
 ## Token Efficiency & Context Budget
 
-Loading 33 skills does **not** load 33 full files into every prompt:
+Loading 35 skills does **not** load 33 full files into every prompt:
 
 - **Progressive Disclosure (Lazy Loading)**: At session start, AI agents only read each skill's YAML frontmatter (`name` + `description`, ~50–80 tokens per skill).
 - **On-Demand Routing**: The full `SKILL.md` and its `references/` or `rules/` are loaded **only** when the user's task matches that skill.
